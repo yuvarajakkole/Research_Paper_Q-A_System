@@ -1,0 +1,35 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector DB / embeddings
+# data/vector_store/
+# data/*.pkl
+# *.faiss
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Flow images (optional if large)
+Flow_img/
+
+# Lock files (optional)
+uv.lock
+
+info
