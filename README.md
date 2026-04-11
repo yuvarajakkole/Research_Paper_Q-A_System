@@ -1,4 +1,4 @@
-# Setup
+# Setup for exicution
 
 python -m venv .venv
 source .venv/bin/activate
@@ -9,4 +9,3 @@ pip install -r requirements.txt
 # Then run:
 
 python -m src.main
-
